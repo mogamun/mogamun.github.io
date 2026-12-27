@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title data-en="Privacy Policy | Pew Pew Express | 8Miho">개인정보처리방침 · 빵빵 우주택배 | 8Miho</title>
-    <meta name="description" content="빵빵 우주택배의 기기 내 저장 정보와 문의 방법을 확인하세요." />
+    <meta name="description" content="빵빵 우주택배의 저장 정보, 선택형 알림과 플레이 분석, 보상 광고 및 데이터 삭제 방법을 확인하세요." />
     <meta name="theme-color" content="#080e21" />
     <meta property="og:title" content="개인정보처리방침 · 빵빵 우주택배" />
-    <meta property="og:description" content="빵빵 우주택배의 기기 내 저장 정보와 문의 방법을 확인하세요." />
+    <meta property="og:description" content="빵빵 우주택배의 저장 정보, 선택형 알림과 플레이 분석, 보상 광고 및 데이터 삭제 방법을 확인하세요." />
     <meta property="og:image" content="https://mogamun.github.io/pew-pew-express/assets/express.webp" />
     <link rel="icon" type="image/webp" href="../assets/mobi.webp" />
     <link rel="preload" as="font" type="font/ttf" href="../../assets/black-han-sans.ttf" crossorigin />
@@ -53,9 +53,9 @@
         <h1><span class="ko">개인정보처리방침</span><span class="en" lang="en">Privacy Policy</span></h1>
         <p class="meta">
           <span class="ko"
-            >8Miho · 빵빵 우주택배 Android v15·v16 및 공식 홈페이지<br />시행일 2026년 12월 27일</span
+            >8Miho · 빵빵 우주택배 Android 및 공식 홈페이지<br />시행일 2026년 12월 27일</span
           ><span class="en" lang="en"
-            >8Miho · Pew Pew Express for Android v15, v16 and official website<br />Effective December 27,
+            >8Miho · Pew Pew Express for Android and the official website<br />Effective December 27,
             2026</span
           >
         </p>
@@ -78,18 +78,70 @@
           </p>
           <p>
             <span class="ko"
-              >v15에는 광고 또는 분석 SDK가 없습니다. 게임은 진행 기록과 설정을 8Miho 서버로 보내거나
-              제3자에게 제공하지 않습니다. Google Play와 운영체제가 자체적으로 처리하는 정보에는 각 서비스의
-              정책이 적용됩니다.</span
+              >게임 저장 파일은 기기에 남습니다. v15에는 광고와 분석 SDK가 없습니다. 아래에는 이후 버전에 추가한
+              기능과 선택 방법을 설명합니다. Google Play와 운영체제가 자체적으로 처리하는 정보에는 각 서비스의 정책이 적용됩니다.</span
             ><span class="en" lang="en"
-              >Version 15 contains no advertising or analytics SDKs. The game does not transmit your
-              progress or settings to 8Miho or share them with third parties. Google Play and your operating
+              >Your save file stays on the device. Version 15 has no advertising or analytics SDKs. The following
+              sections describe features added in later versions and your choices. Google Play and your operating
               system process their own service data under their respective policies.</span
             >
           </p>
         </section>
+        <section id="notifications">
+          <h2><span class="ko">수익과 새 버전 알림</span><span class="en" lang="en">Shop and update alerts</span></h2>
+          <p>
+            <span class="ko">v20부터 게임 설정에서 ‘8시간 수익 한도 알림’과 ‘새 버전 알림’을 각각 선택합니다. 둘 다 처음에는 꺼져 있습니다. Android 알림 권한도 필요합니다. 한쪽을 허용해도 다른 알림이나 플레이 분석이 켜지지 않습니다.</span>
+            <span class="en" lang="en">From v20, choose “Notify when earnings fill (8h)” and “Game update alerts” separately in Settings. Both start off and need Android notification permission. Turning one on does not enable the other or gameplay analytics.</span>
+          </p>
+          <p>
+            <span class="ko">수익 알림은 기기에 저장한 첫 개점 또는 최근 일괄 수금 시각을 기준으로 8시간 후에 예약합니다. 이 알림을 위해 수익이나 수금 시각을 외부로 보내지 않습니다. 수금 창이나 설정에서 끄면 예약을 취소합니다.</span>
+            <span class="en" lang="en">Your device schedules a local reminder for eight hours after your first shop opens or your last collection. This reminder does not send your earnings or collection time off the device. Turn it off in the collection window or Settings to cancel it.</span>
+          </p>
+          <p>
+            <span class="ko">새 버전 알림을 허용하면 Google의 Firebase Cloud Messaging(FCM)이 설치 식별자, 푸시 등록 정보, 앱 버전, 기기·SDK 정보와 배포 대상별 구독 정보를 처리합니다. 내부 테스트와 정식 출시 알림은 구분합니다. 앱이 표시할 업데이트가 있는지는 Google Play에 확인합니다.</span>
+            <span class="en" lang="en">When you opt in to game updates, Google’s Firebase Cloud Messaging (FCM) processes a Firebase installation ID, messaging registration, app version, device and SDK details and a subscription for your release channel. Internal test and public release alerts are separate. The app checks availability with Google Play.</span>
+          </p>
+          <p>
+            <span class="ko">새 버전 알림을 끄면 앱에서 알림 표시를 중단하고 FCM 등록 해제를 요청합니다. 푸시와 관계없이 v18부터 시작할 때, v19부터는 앱으로 돌아올 때도 Google Play에 업데이트를 확인합니다.</span>
+            <span class="en" lang="en">Turning off game update alerts stops the app from displaying them and requests FCM deregistration. Independently of push alerts, the game checks Google Play for updates at launch from v18 and on return to the app from v19.</span>
+          </p>
+        </section>
+        <section id="analytics">
+          <h2><span class="ko">선택한 경우에만 하는 플레이 분석</span><span class="en" lang="en">Optional gameplay analytics</span></h2>
+          <p>
+            <span class="ko">v20부터 ‘플레이 분석 참여’는 기본으로 꺼져 있습니다. 설정에서 설명을 읽고 동의하면 Google Analytics for Firebase를 사용해 게임을 개선합니다. 거절하거나 언제든 끄셔도 진행과 보상은 같습니다. 동의 전의 플레이 이벤트는 모아 두었다가 보내지 않습니다.</span>
+            <span class="en" lang="en">From v20, “Share gameplay analytics” is off by default. Only after you agree in Settings do we use Google Analytics for Firebase to improve the game. You can decline or turn it off at any time without affecting play or rewards. We do not queue gameplay events from before consent for later upload.</span>
+          </p>
+          <p>
+            <span class="ko">Google은 첫 배달 수락·출발·결과와 재도전, 이후 배달 출발과 결과, 상점 설치, 첫 수금과 일반·광고 수금 여부를 처리합니다. 앱 실행, 이용 시간, 버전, 기기·운영체제 정보, IP 주소로 추정한 대략적인 지역과 앱 인스턴스 식별자도 처리할 수 있습니다.</span>
+            <span class="en" lang="en">Google processes first delivery acceptance, departures, outcomes and retries, later delivery starts and outcomes, shop openings, first collection and regular or ad-assisted collections. It may also process app opens, usage duration, version, device and OS information, approximate region derived from IP address and app instance identifiers.</span>
+          </p>
+          <p>
+            <span class="ko">8Miho는 집계 보고서만 이용합니다. 플레이 분석에는 별도 회원 ID를 지정하지 않으며 이메일, 저장 파일, 화물명이나 보유 금액을 싣지 않습니다. 분석용 광고 ID 수집과 맞춤 광고 신호를 끕니다. 보상 광고의 정보 처리는 아래에서 별도로 안내합니다.</span>
+            <span class="en" lang="en">8Miho uses only aggregate reports. We do not assign an account ID or send email addresses, save files, cargo names or balances in gameplay analytics. We disable advertising ID collection and ad personalization signals for analytics. Rewarded advertising is described separately below.</span>
+          </p>
+          <p>
+            <span class="ko">분석을 끄면 수집을 중단하고 기기의 분석 데이터를 초기화합니다. 철회 전에 전송한 기록이 자동으로 모두 삭제되지는 않습니다. 현재 분석 속성에서 이벤트 데이터 보관은 2개월, 사용자 단위 데이터는 마지막 활동부터 14개월로 설정했습니다. 새 활동이 있으면 사용자 데이터 보관 기간이 다시 시작됩니다. 표준 집계 보고서는 더 오래 남을 수 있습니다.</span>
+            <span class="en" lang="en">Turning analytics off stops collection and resets local analytics data. It does not automatically erase all previously sent data. Our <a href="https://support.google.com/analytics/answer/7667196?hl=en">retention settings</a> are two months for event data and 14 months for user-level data. New activity restarts the user-level period. Standard aggregate reports may remain longer.</span>
+          </p>
+        </section>
+        <section id="firebase-data">
+          <h2><span class="ko">Google의 처리와 설치 정보 삭제</span><span class="en" lang="en">Processing by Google and deletion of installation data</span></h2>
+          <p>
+            <span class="ko">선택한 기능을 제공하기 위해 등록하거나 이용할 때 위 정보가 암호화된 통신으로 Google LLC에 전송됩니다. Google은 IP 주소 등 연결 정보를 처리하며 미국 등 Google이나 그 수탁자가 설비를 운영하는 국가에서 정보를 처리·보관할 수 있습니다. 동의하지 않으시면 해당 기능을 끈 상태로 두세요.</span>
+            <span class="en" lang="en">When you register for or use a selected feature, the information described above is sent to Google LLC over encrypted connections to provide that feature. Google processes connection information such as IP addresses. Data may be processed and stored in the United States or other countries where Google or its providers operate facilities. To decline, leave the feature off.</span>
+          </p>
+          <p>
+            <span class="ko">Firebase는 설치 식별자를 삭제 요청이 있을 때까지 보관합니다. 새 버전 알림과 플레이 분석을 모두 끄면 앱이 더 이상 쓰지 않는 설치 식별자의 삭제를 요청합니다. 오프라인이면 연결 후 앱을 다시 열어 주세요. Google은 삭제 요청이 처리되면 관련 데이터를 운영·백업 시스템에서 180일 이내에 삭제합니다. 분석 기록에는 위의 별도 기간이 적용됩니다.</span>
+            <span class="en" lang="en">Firebase retains the installation ID until deletion is requested. When you switch off both update alerts and gameplay analytics, the app requests deletion of the unused installation ID. If offline, reopen the app after reconnecting. Google removes associated data from live and backup systems within 180 days of the deletion request. Analytics data follows the separate retention periods above.</span>
+          </p>
+          <p>
+            <span class="ko">자세한 내용은 Google의 <a href="https://firebase.google.com/support/privacy?hl=ko">Firebase 개인정보 보호</a>, <a href="https://firebase.google.com/docs/projects/manage-installations?hl=ko">설치 식별자 삭제</a>, <a href="https://support.google.com/analytics/answer/7667196?hl=ko">분석 데이터 보관</a> 안내를 참고하세요. 문의와 권리 행사는 <a href="mailto:mogamun@gmail.com">mogamun@gmail.com</a>으로 요청할 수 있습니다.</span>
+            <span class="en" lang="en">See Google’s guidance on <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://firebase.google.com/docs/projects/manage-installations">installation ID deletion</a>. Contact <a href="mailto:mogamun@gmail.com">mogamun@gmail.com</a> with questions or to exercise your rights.</span>
+          </p>
+        </section>
         <section>
-          <h2><span class="ko">선택형 보상 광고 (v16)</span><span class="en" lang="en">Optional rewarded ads (v16)</span></h2>
+          <h2><span class="ko">선택형 보상 광고 (v16부터)</span><span class="en" lang="en">Optional rewarded ads (from v16)</span></h2>
           <p>
             <span class="ko">일반 수금은 광고 없이 이용할 수 있습니다. 파트너 상점에서 ‘광고 보고 골드 2배’를 선택한 경우에만 Google AdMob에 광고를 요청합니다. 맞춤 광고는 사용 중지하고, 시청 완료 신호를 받으면 해당 수금의 골드만 한 번 더 지급합니다.</span>
             <span class="en" lang="en">You can collect shop earnings without watching an ad. We request an ad from Google AdMob only when you select “Watch ad for 2× gold”. We disable personalized ads. Once the ad reports completion, the game awards the same amount of gold one more time.</span>
@@ -204,9 +256,9 @@
         <section>
           <h2><span class="ko">방침 변경</span><span class="en" lang="en">Policy updates</span></h2>
           <p>
-            <span class="ko">개인정보 처리 방식이 달라지면 변경 내용과 시행일을 이 페이지에 안내합니다.</span
+            <span class="ko">2026년 12월 27일에 새 버전 알림과 플레이 분석, 수익 알림에 대한 설명을 추가했습니다. 변경 사항과 시행일은 이 페이지에 안내합니다.</span
             ><span class="en" lang="en"
-              >We will post changes to our data practices and their effective date on this page.</span
+              >On December 27, 2026, we added details about update alerts, gameplay analytics and local earnings reminders. We will post changes and their effective dates here.</span
             >
           </p>
         </section>
