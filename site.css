@@ -210,7 +210,7 @@ i {
   transform: skewX(-21deg);
   margin-left: 4px;
 }
-h1 {
+:is(h1, .cover-title h2) {
   margin: 0.23em 0 0.29em -0.01em;
   transform: rotate(-4deg) skewX(-12deg);
   transform-origin: 22% 55%;
@@ -224,14 +224,14 @@ h1 {
   paint-order: stroke fill;
   filter: drop-shadow(0 0.065em 0 #264384) drop-shadow(0 0.045em 0 #061637) drop-shadow(0 0 0.13em #007dff55);
 }
-h1 b {
+:is(h1, .cover-title h2) b {
   color: #ffc13c;
   font-weight: inherit;
   -webkit-text-stroke: inherit;
   paint-order: stroke fill;
   text-shadow: 0 0.035em 0 #ea7b16;
 }
-h1 .en {
+:is(h1, .cover-title h2) .en {
   text-transform: uppercase;
   letter-spacing: -0.04em;
   font-size: 0.85em;
@@ -496,7 +496,7 @@ figcaption {
   .sky {
     object-position: 57% center;
   }
-  h1 {
+  :is(h1, .cover-title h2) {
     font-size: 8.6vw;
   }
   .track {
@@ -605,21 +605,21 @@ figcaption {
     transform: skew(-21deg);
     background: repeating-linear-gradient(90deg, var(--sun) 0 24%, transparent 24% 38%);
   }
-  h1 {
+  :is(h1, .cover-title h2) {
     font-size: clamp(48px, 11.8vw, 80px);
     transform-origin: center;
     margin: 0.33em auto 0.47em;
   }
-  h1 br {
+  :is(h1, .cover-title h2) br {
     display: none;
   }
-  h1 b {
+  :is(h1, .cover-title h2) b {
     margin-left: 0.1em;
   }
-  h1 .en b {
+  :is(h1, .cover-title h2) .en b {
     margin-left: 0.16em;
   }
-  h1 .en {
+  :is(h1, .cover-title h2) .en {
     font-size: 0.74em;
   }
   .intro p {
@@ -734,5 +734,206 @@ figcaption {
   }
   * {
     transition: none !important;
+  }
+}
+
+.directory {
+  display: flex;
+  min-height: 100dvh;
+  flex-direction: column;
+}
+.catalog {
+  padding: clamp(24px, 3.4vw, 58px) 0 clamp(40px, 5vw, 80px);
+  margin-block: 0 auto;
+}
+.catalog .list-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font:
+    800 clamp(26px, 2.3vw, 36px) / 1.3 system-ui,
+    sans-serif;
+  letter-spacing: -0.05em;
+  margin: 0 0 24px;
+  transform: none;
+  filter: none;
+  -webkit-text-stroke: 0;
+  color: #fff;
+}
+.list-heading i {
+  width: 0.64em;
+  height: 0.76em;
+}
+.game-card {
+  border: 1px solid #2b3a5b;
+  overflow: hidden;
+  border-radius: 24px;
+  background: linear-gradient(110deg, #142341, #0d162e);
+}
+.game-card + .game-card {
+  margin-top: 38px;
+}
+.cover {
+  position: relative;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  aspect-ratio: 2.5;
+  overflow: hidden;
+  padding-left: 6%;
+}
+.cover:focus-visible {
+  outline-offset: -4px;
+}
+.cover-title h2 {
+  display: block;
+  font-size: clamp(60px, 6.6vw, 104px);
+  margin-bottom: 0;
+}
+.cover .sky {
+  transition: transform 0.35s;
+}
+.cover:hover .sky {
+  transform: scale(1.018);
+}
+.card-info {
+  display: flex;
+  align-items: center;
+  padding: clamp(24px, 2.8vw, 42px);
+  gap: 24px;
+}
+.card-info img {
+  border-radius: 20px;
+}
+.card-summary {
+  max-width: 675px;
+  word-break: keep-all;
+}
+.card-summary h3 {
+  font-size: clamp(20px, 1.7vw, 28px);
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+.card-summary p {
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: clamp(15px, 1.1vw, 17px);
+}
+.game-links {
+  display: grid;
+  justify-items: center;
+  gap: 17px;
+  margin-left: auto;
+}
+.game-links .cta {
+  margin: 0;
+  padding: 12px 20px;
+  font-size: 16px;
+}
+.privacy-link {
+  font-weight: 600;
+  font-size: 14px;
+  color: #d3def2;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #7186a5;
+}
+.privacy-link:hover {
+  color: var(--sun);
+}
+@media (max-width: 900px) {
+  .card-info {
+    gap: 18px;
+  }
+  .card-info img {
+    width: 58px;
+    height: 58px;
+    border-radius: 14px;
+  }
+  .game-links .cta {
+    padding: 10px 13px;
+    font-size: 14px;
+    gap: 0;
+  }
+  .cover {
+    min-height: 290px;
+  }
+  .cover .sky {
+    object-position: 65% center;
+  }
+}
+@media (max-width: 680px) {
+  .catalog .list-heading {
+    margin-bottom: 17px;
+  }
+  .game-card {
+    border-radius: 18px;
+  }
+  .cover {
+    aspect-ratio: 1.44;
+    min-height: 0;
+    padding: 0;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .cover .sky {
+    height: 100%;
+    width: 100%;
+    aspect-ratio: auto;
+    object-position: 93% center;
+  }
+  .cover:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(0deg, #101e39ec, transparent 42%);
+  }
+  .cover .kicker {
+    display: none;
+  }
+  .cover-title h2 {
+    font-size: 10.4vw;
+    margin: 0 0 0.18em;
+    line-height: 1.12;
+  }
+  .card-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px;
+  }
+  .card-info img,
+  .card-summary h3 {
+    display: none;
+  }
+  .card-summary p {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  .game-links {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .game-links .cta {
+    font-size: 14px;
+    padding: 10px 13px;
+  }
+  .privacy-link {
+    font-size: 13px;
+  }
+}
+@media (max-width: 375px) {
+  .game-links .cta svg {
+    display: none;
+  }
+  .game-links .cta {
+    padding-inline: 9px;
+  }
+  .card-info {
+    padding: 16px;
   }
 }

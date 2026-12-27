@@ -16,7 +16,7 @@ for (const link of document.querySelectorAll('a[href$="index.html"]')) {
 }
 const track = document.querySelector(".track");
 if (english) {
-  document.title = (track ? "" : "Privacy Policy | ") + "Pew Pew Express | 8Miho";
+  document.title = document.querySelector("title").dataset.en;
 }
 if (track) setupGallery();
 
